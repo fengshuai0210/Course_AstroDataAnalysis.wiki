@@ -1,19 +1,7 @@
-Welcome to the AstroDataReduction wiki!
+# 天文数据处理课程（Data Analysis for Astronomy）
 
-### 2020年天文数据与处理的课程作业：
+*2021-2022学年第一学期*
 
-#### 光谱拟合
+## 往年课程
 
-1.测量光谱的Halpha、Hbeta、[OIII]5007以及[NII]6584的发射线流量及其误差
-
-2.计算[OIII]5007/Halpha和[NII]6584/Hbeta的发射线流量比及其误差
-
-_需要给出计算结果和源代码_
-
-#### 方法
-
-不限
-
-#### 考点
-
-误差分析方法，模型拟合方法
+* [2020-2021学年](2021_Homework.md)
